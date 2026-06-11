@@ -44,7 +44,7 @@ full write-up.
 ## 🗂️ Repository structure
 
 ```
-Disease-Feature-Analysis/
+disease-feature-analysis/
 ├── Disease_Feature_Analysis.py        # End-to-end analysis script
 ├── streamlit_app.py                   # Interactive Streamlit dashboard
 ├── medical_data.csv                   # Raw medical data
